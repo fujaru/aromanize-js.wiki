@@ -4,5 +4,5 @@ Contents
 [npm Repository](https://www.npmjs.com/package/aromanize)
 
 ### Documentation
-1. [[Aromanize|Aromanize]]
-2. [[String|String]]
+1. [[Aromanize|API:Aromanize]]
+2. [[String|API:String]]
