@@ -32,7 +32,7 @@ Converts text to Romaja (Latin script). Conversion is done using default convers
 
 This is an alias of [Aromanize.toLatin()](#tolatin)
 
-**Parameters:**
+**Options/Parameters:**
 
 * text 
 
@@ -52,7 +52,7 @@ toLatin(options)
 
 Converts text to Romaja (Latin script). Conversion is done using default conversion rule. If you wish to romanize using a specific romanization rule, please use [Aromanize.hangulToLatin()](#hangultolatin).
 
-**Parameters:**
+**Options/Parameters:**
 
 * text
 
