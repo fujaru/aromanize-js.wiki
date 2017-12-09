@@ -32,7 +32,7 @@ Please note that when it is disabled, all methods listed here will not be availa
 romanize(rule = 'rr')
 ```
 
-Converts text to Romaja (Latin script). Conversion is done using default conversion rule.
+Converts text to Romaja (Latin script).
 
 This is a wrapper function of [[Aromanize.romanize()|API:Aromanize#romanize]].
 
