@@ -4,5 +4,7 @@ Contents
 [npm Repository](https://www.npmjs.com/package/aromanize)
 
 ### Documentation
-1. [[Aromanize|API:Aromanize]]
-2. [[String|API:String]]
+1. [[Transcription Rules]]
+2. API Documentation
+    1. [[Aromanize|API:Aromanize]]
+    2. [[String|API:String]]
