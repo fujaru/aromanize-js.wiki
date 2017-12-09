@@ -14,7 +14,7 @@ Converts Hangul to Romaja (Latin script).
 
 `text` `string` Source string.
 
-`rule = 'rr'` `string` Romanization rule. See [[Transcription Rules]] for possible values.
+`rule = 'rr'` `string` Romanization rule. Possible values are: `rr`, `rr-translit`. See [[Transcription Rules]] for more info. 
 
 ### romanize
 `since 0.1`
