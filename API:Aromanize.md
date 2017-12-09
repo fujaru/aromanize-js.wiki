@@ -25,7 +25,7 @@ romanize(text)
 
 Converts text to Romaja (Latin script). Conversion is done using default conversion rule.
 
-This is an alias of [Aromanize.toLatin()](#toLatin)
+This is an alias of [Aromanize.toLatin()](#tolatin)
 
 **Parameters:**
 
@@ -38,7 +38,7 @@ This is an alias of [Aromanize.toLatin()](#toLatin)
 toLatin(text)
 ```
 
-Converts text to Romaja (Latin script). Conversion is done using default conversion rule. If you wish to romanize using a specific romanization rule, please use [Aromanize.hangulToLatin()](#hangulToLatin).
+Converts text to Romaja (Latin script). Conversion is done using default conversion rule. If you wish to romanize using a specific romanization rule, please use [Aromanize.hangulToLatin()](#hangultolatin).
 
 **Parameters:**
 
