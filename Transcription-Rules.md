@@ -29,3 +29,11 @@ Sample romanization differences between RR and RR Transliteration:
 </tr>
 </table>
 </tr>
+
+### SKATS Coding `skats`
+
+Transliteration of Hangul based on Standard Korean Alphabet Transliteration System (SKATS). It is a bidirectional Korean Morse code mapping using Alphabet characters.
+
+### Indonesian Transcription `ebi`
+
+This transcription is based on Indonesian Spelling standard (Ejaan Bahasa Indonesia 2015), with additional diacritics and vowel to differentiate e (é è eu) and o (o ö) sounds, similar to Acehnese and Sundanese Latin scripts.
