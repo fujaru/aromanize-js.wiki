@@ -18,7 +18,7 @@ Converts Hangul to Romaja (Latin script).
 
 * rule
 
-   `string` Romanization rule. Possible values are: `rr`, `rr-translit`. See [[Transcription Rules]] for more info. 
+   `string` Romanization rule. See [[Transcription Rules]] for list of possible values. 
 
 ### romanize
 `since 0.1`
@@ -28,7 +28,7 @@ romanize(text, rule = 'rr')
 romanize(options)
 ```
 
-Converts text to Romaja (Latin script). Conversion is done using default conversion rule.
+Converts text to Romaja (Latin script). 
 
 This is an alias of [Aromanize.toLatin()](#tolatin)
 
@@ -40,7 +40,7 @@ This is an alias of [Aromanize.toLatin()](#tolatin)
 
 * rule
 
-   `string` Romanization rule. Possible values are: `rr`, `rr-translit`. See [[Transcription Rules]] for more info. 
+   `string` Romanization rule. See [[Transcription Rules]] for list of possible values. 
 
 ### toLatin
 `since 0.1`
@@ -50,7 +50,7 @@ toLatin(text, rule = 'rr')
 toLatin(options)
 ```
 
-Converts text to Romaja (Latin script). Conversion is done using default conversion rule. If you wish to romanize using a specific romanization rule, please use [Aromanize.hangulToLatin()](#hangultolatin).
+Converts text to Romaja (Latin script).
 
 **Options/Parameters:**
 
@@ -60,4 +60,4 @@ Converts text to Romaja (Latin script). Conversion is done using default convers
 
 * rule
 
-   `string` Romanization rule. Possible values are: `rr`, `rr-translit`. See [[Transcription Rules]] for more info. 
+   `string` Romanization rule. See [[Transcription Rules]] for list of possible values. 
