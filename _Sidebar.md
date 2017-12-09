@@ -2,3 +2,7 @@ Contents
 =========
 [Project Homepage](https://github.com/fujaru/aromanize-js)<br />
 [npm Repository](https://www.npmjs.com/package/aromanize)
+
+### Documentation
+1. [[Aromanize|Aromanize]]
+2. [[String|String]]
