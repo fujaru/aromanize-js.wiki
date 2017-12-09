@@ -2,7 +2,7 @@ This page contains list of extended String functions.
 
 **DISABLING STRING EXTENSION**
 
-String extension may be disabled by assigning a global flag `AROMANIZE_EXTEND_STRING = false` before including `aromanize.js`. There are also several simpler ways to disable it. 
+String extension is enabled by default. However it may be disabled by assigning a global flag `AROMANIZE_EXTEND_STRING = false` before including `aromanize.js`. There are also several simpler ways to disable it. 
 
 ```html
 <script type="text/javascript">
