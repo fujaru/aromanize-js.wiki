@@ -21,14 +21,13 @@ Converts Hangul to Romaja (Latin script).
 
 ```js
 romanize(text)
-romanize(options)
 ```
 
 Converts text to Romaja (Latin script). Conversion is done using default conversion rule.
 
 This is an alias of [Aromanize.toLatin()](#toLatin)
 
-**Options/Parameters:**
+**Parameters:**
 
 `text` `string` Source string.
 
@@ -37,11 +36,10 @@ This is an alias of [Aromanize.toLatin()](#toLatin)
 
 ```js
 toLatin(text)
-toLatin(options)
 ```
 
 Converts text to Romaja (Latin script). Conversion is done using default conversion rule. If you wish to romanize using a specific romanization rule, please use [Aromanize.hangulToLatin()](#hangulToLatin).
 
-**Options/Parameters:**
+**Parameters:**
 
 `text` `string` Source string.
