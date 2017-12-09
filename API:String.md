@@ -29,9 +29,15 @@ Please note that when it is disabled, all methods listed here will not be availa
 `since 0.1`
 
 ```js
-romanize(text)
+romanize(rule = 'rr')
 ```
 
 Converts text to Romaja (Latin script). Conversion is done using default conversion rule.
 
 This is a wrapper function of [[Aromanize.romanize()|API:Aromanize#romanize]].
+
+**Parameters:**
+
+* rule
+
+  `String` Transliteration rule to use.
