@@ -8,4 +8,5 @@ Contents
 2. API Documentation
     1. [[Aromanize|API:Aromanize]]
     2. [[String|API:String]]
-    3. [[Rulemaps|API:Aromanize:rules]]
+3. Developer Documentation
+    1. [[Rulemaps|Dev:Rulemaps]]
