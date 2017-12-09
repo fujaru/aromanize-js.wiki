@@ -34,4 +34,4 @@ romanize(text)
 
 Converts text to Romaja (Latin script). Conversion is done using default conversion rule.
 
-This is a wrapper function of `Aromanize.toLatin()`.
+This is a wrapper function of [[Aromanize.romanize()|API:Aromanize#romanize]].
