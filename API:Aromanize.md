@@ -30,31 +30,11 @@ romanize(options)
 
 Converts text to Romaja (Latin script). 
 
-This is an alias of [Aromanize.toLatin()](#tolatin)
+This is an alias of [Aromanize.hangulToLatin()](#hangultolatin)
 
 **Options/Parameters:**
 
 * text 
-
-   `string` Source string.
-
-* rule
-
-   `string` Romanization rule. See [[Transcription Rules]] for list of possible values. 
-
-### toLatin
-`since 0.1`
-
-```js
-toLatin(text, rule = 'rr')
-toLatin(options)
-```
-
-Converts text to Romaja (Latin script).
-
-**Options/Parameters:**
-
-* text
 
    `string` Source string.
 
