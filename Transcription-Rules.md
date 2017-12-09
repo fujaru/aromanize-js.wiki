@@ -36,4 +36,6 @@ Transliteration of Hangul based on Standard Korean Alphabet Transliteration Syst
 
 ### Indonesian Transcription `ebi`
 
-This rule transcribes Hangul to Latin script with Indonesian Spelling standard (Ejaan Bahasa Indonesia 2015), with additional diacritics and vowel to differentiate e (é è eu) and o (o ö) sounds, similar to Acehnese and Sundanese Latin scripts.
+This rule is derived from Revised Romanization to transcribe Hangul to Latin script with Indonesian Spelling standard (Ejaan Bahasa Indonesia 2015), with additional diacritics and vowel to differentiate e (é è eu) and o (o ö) sounds, similar to Acehnese and Sundanese Latin scripts.
+
+Since it is derived from Revised Romanization rule, all limitations apply to this rule as well.
