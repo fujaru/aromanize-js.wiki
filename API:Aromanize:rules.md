@@ -1,6 +1,6 @@
 This page documents how transliteration rulemap works. The rules are defined under `Aromanize.rules` object. This documentation is intended for developers to define new transliteration rules utilizing Aromanize transliteration engine.
 
-## Hangul to Latin
+## From Hangul
 
 ```js
 {
