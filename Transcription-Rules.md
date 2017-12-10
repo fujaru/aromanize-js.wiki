@@ -40,6 +40,8 @@ This rule is derived from Revised Romanization to transcribe Hangul to Latin scr
 
 Since it is derived from Revised Romanization rule, all limitations apply to this implementation as well.
 
+## Hangul - Cyrillic
+
 ### Konsevich `konsevich`
 
 Transcription to Cyrillic script based on Sistema Konsevicha (Систе́ма Конце́вича). Similar to RR, this implementation does not make proper capitalization of words.
