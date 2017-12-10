@@ -6,7 +6,7 @@ There are several transcription/transliteration rules available. You may specify
 
 This romanization is based on the official Korean language romanization system (국어의 로마자 표기법) in South Korea. 
 
-Due to technical limitations to discern names and classify words, this library does not properly produce correct romanization for the following:
+Due to technical limitations to discern names and classify words, this implementation does not properly produce correct romanization for the following:
 * Final consonants in personal names get phonologically changed. For example, 이석민 is romanized to "iseongmin" instead of "I Seokmin"
 * Administrative units are not hyphenated. For example, 강원도 becomes "gangwondo" instead of "Gangwon-do".
 * Proper nouns are not capitalized.
@@ -38,8 +38,8 @@ Transliteration of Hangul based on Standard Korean Alphabet Transliteration Syst
 
 This rule is derived from Revised Romanization to transcribe Hangul to Latin script with Indonesian Spelling standard (Ejaan Bahasa Indonesia 2015), with additional diacritics and vowel to differentiate e (é è eu) and o (o ö) sounds, similar to Acehnese and Sundanese Latin scripts.
 
-Since it is derived from Revised Romanization rule, all limitations apply to this rule as well.
+Since it is derived from Revised Romanization rule, all limitations apply to this implementation as well.
 
 ### Konsevich `konsevich`
 
-Transcription to Cyrillic script based on Sistema Konsevicha (Систе́ма Конце́вича). Similar to RR, this transcription does not make proper capitalization of words.
+Transcription to Cyrillic script based on Sistema Konsevicha (Систе́ма Конце́вича). Similar to RR, this implementation does not make proper capitalization of words.
